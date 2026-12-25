@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "environment": "Node VM simulated DOM events",
+  "checks": [
+    "adult entry gate",
+    "batch plan and valid AI JSON import",
+    "draft default",
+    "all review checks required",
+    "approved-only package",
+    "edit resets approval",
+    "persisted state",
+    "coverage"
+  ]
+}

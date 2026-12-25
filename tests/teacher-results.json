@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "generation plan exact match",
+    "reject incorrect grade/world/concept/count",
+    "five mandatory review checks",
+    "approved export",
+    "editing revokes approval",
+    "coverage and missing targets",
+    "duplicate protection",
+    "student package validation"
+  ]
+}
