@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-01",
+  "demoLabel": "雨季前的小小糧倉",
+  "cases": [
+    {
+      "id": "demo-teacher-01",
+      "title": "雨季前的小小糧倉",
+      "grade": 3,
+      "world": 0,
+      "concept": 4,
+      "role": "阿勤",
+      "scene": "天氣晴朗，小螞蟻看見糧倉還有空位，朋友邀牠去玩。",
+      "task": "搬一小份糧食",
+      "distraction": "去草地玩",
+      "constraint": "天黑前要回家",
+      "actions": [
+        {
+          "text": "先搬一小份再休息",
+          "effect": "糧倉有了準備，還能玩一下"
+        },
+        {
+          "text": "一直玩到天黑",
+          "effect": "今天準備的時間少了"
+        },
+        {
+          "text": "請朋友一起分工",
+          "effect": "可以互相幫忙，仍要完成自己的部分"
+        }
+      ],
+      "transfer": "明天要帶色紙去上課，今晚還沒放進書包。",
+      "transferActions": [
+        {
+          "text": "現在放入書包",
+          "effect": "早上比較不匆忙"
+        },
+        {
+          "text": "明早再找",
+          "effect": "可能需要多留時間"
+        },
+        {
+          "text": "先看老師清單",
+          "effect": "能確認有沒有漏帶"
+        }
+      ],
+      "strategy": "提前準備法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習提早預備未來需要。"
+    }
+  ]
+}

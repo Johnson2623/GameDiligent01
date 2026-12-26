@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-02",
+  "demoLabel": "作業卡住時的兩分鐘",
+  "cases": [
+    {
+      "id": "demo-teacher-02",
+      "title": "作業卡住時的兩分鐘",
+      "grade": 4,
+      "world": 1,
+      "concept": 7,
+      "role": "同學小安",
+      "scene": "放學後有一題自然作業不會，動畫正要開始。",
+      "task": "讀懂作業題目",
+      "distraction": "看動畫",
+      "constraint": "晚餐前有十五分鐘",
+      "actions": [
+        {
+          "text": "先讀題兩分鐘並標記疑問",
+          "effect": "有了可求助的線索"
+        },
+        {
+          "text": "先看動畫再決定",
+          "effect": "剩餘時間可能變少"
+        },
+        {
+          "text": "請家人直接代寫",
+          "effect": "自己仍不清楚怎麼做"
+        }
+      ],
+      "transfer": "隔天要做閱讀心得，不知道怎麼開始。",
+      "transferActions": [
+        {
+          "text": "先寫一句自己的想法",
+          "effect": "打開了第一步"
+        },
+        {
+          "text": "一直等靈感",
+          "effect": "可能沒有進度"
+        },
+        {
+          "text": "請老師提供提問",
+          "effect": "能找到適合自己的方向"
+        }
+      ],
+      "strategy": "兩分鐘開始法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習先開始可行的小步驟。"
+    }
+  ]
+}

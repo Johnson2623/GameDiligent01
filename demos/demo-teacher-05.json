@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-05",
+  "demoLabel": "桌面上的三樣東西",
+  "cases": [
+    {
+      "id": "demo-teacher-05",
+      "title": "桌面上的三樣東西",
+      "grade": 3,
+      "world": 2,
+      "concept": 0,
+      "role": "整理夥伴",
+      "scene": "桌上有鉛筆、課本和玩具，明天需要課本。",
+      "task": "把課本放回固定位置",
+      "distraction": "繼續玩玩具",
+      "constraint": "收拾時間只有五分鐘",
+      "actions": [
+        {
+          "text": "先收課本再收玩具",
+          "effect": "明天容易找到課本"
+        },
+        {
+          "text": "先玩不整理",
+          "effect": "明天可能要找很久"
+        },
+        {
+          "text": "請家人提醒收哪一樣",
+          "effect": "能確認第一步"
+        }
+      ],
+      "transfer": "美術課結束，自己的彩色筆還散在桌面。",
+      "transferActions": [
+        {
+          "text": "先把自己的彩色筆收進盒子",
+          "effect": "能完成一件小事"
+        },
+        {
+          "text": "直接離開",
+          "effect": "可能找不到筆"
+        },
+        {
+          "text": "和同桌確認哪些是自己的",
+          "effect": "能避免收錯"
+        }
+      ],
+      "strategy": "兩分鐘開始法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習主動開始一小步。"
+    }
+  ]
+}

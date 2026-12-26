@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-04",
+  "demoLabel": "比賽前的一晚",
+  "cases": [
+    {
+      "id": "demo-teacher-04",
+      "title": "比賽前的一晚",
+      "grade": 6,
+      "world": 9,
+      "concept": 11,
+      "role": "時間守護員",
+      "scene": "明天要參加朗讀比賽，還想練習，但今天已經感到疲倦。",
+      "task": "安排最後練習與睡眠",
+      "distraction": "反覆練到深夜",
+      "constraint": "需要保留正常睡眠",
+      "actions": [
+        {
+          "text": "簡短練習難句後休息",
+          "effect": "能兼顧熟悉度與精神"
+        },
+        {
+          "text": "練到很晚",
+          "effect": "隔天可能疲倦"
+        },
+        {
+          "text": "先休息並請老師協助重點",
+          "effect": "能維持身體狀態並調整計畫"
+        }
+      ],
+      "transfer": "週末同時有球隊練習和作業，身體有些累。",
+      "transferActions": [
+        {
+          "text": "與家人討論可行時間",
+          "effect": "可以保留休息並完成責任"
+        },
+        {
+          "text": "取消所有休息",
+          "effect": "可能影響精神"
+        },
+        {
+          "text": "把任務切小並安排休息",
+          "effect": "進度比較容易掌握"
+        }
+      ],
+      "strategy": "適當休息法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習勤勞也需要休息與調整。"
+    }
+  ]
+}

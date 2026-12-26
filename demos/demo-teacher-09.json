@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-09",
+  "demoLabel": "我的衣物我負責",
+  "cases": [
+    {
+      "id": "demo-teacher-09",
+      "title": "我的衣物我負責",
+      "grade": 4,
+      "world": 7,
+      "concept": 2,
+      "role": "家人",
+      "scene": "洗好的衣服放在椅子上，家人已忙了一整天。",
+      "task": "收好自己的衣物",
+      "distraction": "玩桌遊",
+      "constraint": "只處理自己能安全完成的部分",
+      "actions": [
+        {
+          "text": "先摺好自己的衣服",
+          "effect": "家人少一項工作"
+        },
+        {
+          "text": "等家人收完",
+          "effect": "自己的責任交給別人"
+        },
+        {
+          "text": "問家人正確放置位置",
+          "effect": "能避免收錯"
+        }
+      ],
+      "transfer": "借來的圖書今天要歸還。",
+      "transferActions": [
+        {
+          "text": "先確認書本與歸還時間",
+          "effect": "能按約定完成"
+        },
+        {
+          "text": "等別人提醒",
+          "effect": "可能忘記"
+        },
+        {
+          "text": "請大人協助提醒",
+          "effect": "能安排完成責任"
+        }
+      ],
+      "strategy": "任務清單法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習完成自己的責任。"
+    }
+  ]
+}

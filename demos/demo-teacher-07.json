@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-07",
+  "demoLabel": "兩天後的戶外教學",
+  "cases": [
+    {
+      "id": "demo-teacher-07",
+      "title": "兩天後的戶外教學",
+      "grade": 5,
+      "world": 5,
+      "concept": 5,
+      "role": "探險老師",
+      "scene": "老師給了裝備清單，你需要區分已準備、待確認和需家人協助的物品。",
+      "task": "整理裝備清單",
+      "distraction": "先看旅遊影片",
+      "constraint": "明天還有其他功課",
+      "actions": [
+        {
+          "text": "分三類逐項整理",
+          "effect": "能提早發現缺漏"
+        },
+        {
+          "text": "全部留到出發前",
+          "effect": "可能沒有時間補齊"
+        },
+        {
+          "text": "先理出需協助物品",
+          "effect": "家人能安排時間幫忙"
+        }
+      ],
+      "transfer": "下週班級成果展要準備作品與展示卡。",
+      "transferActions": [
+        {
+          "text": "分開列清單和期限",
+          "effect": "能安排先後"
+        },
+        {
+          "text": "只忙做展示卡",
+          "effect": "作品可能未準備好"
+        },
+        {
+          "text": "先問老師展示規則",
+          "effect": "能避免做錯方向"
+        }
+      ],
+      "strategy": "大任務切小法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習安排先後步驟。"
+    }
+  ]
+}

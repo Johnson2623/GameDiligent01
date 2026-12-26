@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-08",
+  "demoLabel": "紙橋承重的修正",
+  "cases": [
+    {
+      "id": "demo-teacher-08",
+      "title": "紙橋承重的修正",
+      "grade": 6,
+      "world": 10,
+      "concept": 10,
+      "role": "同伴小智",
+      "scene": "紙橋測試時彎曲了，組員想直接重做，你希望用觀察找出有效改法。",
+      "task": "找出可能的彎曲原因",
+      "distraction": "一直照舊重做",
+      "constraint": "紙材有限，由老師指導",
+      "actions": [
+        {
+          "text": "記錄彎曲的位置後改一項",
+          "effect": "能比較前後差異"
+        },
+        {
+          "text": "每次同時改所有部位",
+          "effect": "較難知道哪個有效"
+        },
+        {
+          "text": "請老師確認測試方式",
+          "effect": "能取得安全且清楚的建議"
+        }
+      ],
+      "transfer": "數學小組發現圖表結果與原先預測不同。",
+      "transferActions": [
+        {
+          "text": "先核對資料與標示",
+          "effect": "可能找到錯誤"
+        },
+        {
+          "text": "直接改答案",
+          "effect": "難以說明原因"
+        },
+        {
+          "text": "與組員討論替代解釋",
+          "effect": "可檢查不同想法"
+        }
+      ],
+      "strategy": "尋求協助法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習採用有效且安全的方法。"
+    }
+  ]
+}

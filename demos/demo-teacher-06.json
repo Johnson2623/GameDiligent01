@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-06",
+  "demoLabel": "豆苗觀察日記",
+  "cases": [
+    {
+      "id": "demo-teacher-06",
+      "title": "豆苗觀察日記",
+      "grade": 4,
+      "world": 3,
+      "concept": 6,
+      "role": "小園丁",
+      "scene": "小園丁想知道豆苗每天的變化，今天朋友約他去操場。",
+      "task": "記下豆苗今天的樣子",
+      "distraction": "馬上去玩",
+      "constraint": "每次觀察只要幾分鐘",
+      "actions": [
+        {
+          "text": "每天固定時間看一看",
+          "effect": "可以比較變化"
+        },
+        {
+          "text": "等長高才記",
+          "effect": "少了中間的觀察"
+        },
+        {
+          "text": "今天寫很多以後不記",
+          "effect": "不容易知道每天差異"
+        }
+      ],
+      "transfer": "想練習寫字，每天都有其他活動。",
+      "transferActions": [
+        {
+          "text": "每天練三個字",
+          "effect": "可以累積小進步"
+        },
+        {
+          "text": "一次練完一整本",
+          "effect": "可能太累"
+        },
+        {
+          "text": "和老師訂小目標",
+          "effect": "較容易持續"
+        }
+      ],
+      "strategy": "每日一小步",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習日積月累地努力。"
+    }
+  ]
+}

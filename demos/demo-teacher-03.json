@@ -1,0 +1,52 @@
+{
+  "format": "diligence-scenario-bank",
+  "version": "1.1",
+  "status": "draft",
+  "demoId": "demo-teacher-03",
+  "demoLabel": "班級報紙的共同承諾",
+  "cases": [
+    {
+      "id": "demo-teacher-03",
+      "title": "班級報紙的共同承諾",
+      "grade": 5,
+      "world": 4,
+      "concept": 9,
+      "role": "小組夥伴",
+      "scene": "小組約定今天交圖文，兩位組員需要你的訪問摘要才能排版。",
+      "task": "整理並交付摘要",
+      "distraction": "和同學打球",
+      "constraint": "午休後要合稿",
+      "actions": [
+        {
+          "text": "先交已整理部分並說明剩餘進度",
+          "effect": "夥伴能先排版"
+        },
+        {
+          "text": "打完球才告知",
+          "effect": "團隊可能要重排時間"
+        },
+        {
+          "text": "與組員協調換分工",
+          "effect": "能調整負擔，但須對方同意"
+        }
+      ],
+      "transfer": "班級合唱活動需要每組準備一段介紹。",
+      "transferActions": [
+        {
+          "text": "確認各組負責內容",
+          "effect": "減少重複與遺漏"
+        },
+        {
+          "text": "全部自己決定",
+          "effect": "其他人可能不清楚分工"
+        },
+        {
+          "text": "先共享草稿再修",
+          "effect": "團隊有機會共同改善"
+        }
+      ],
+      "strategy": "團隊分工法",
+      "bibleLink": "箴言6:6–8提醒我們觀察螞蟻，主動按時預備。這個情境可以練習彼此分工共同預備。"
+    }
+  ]
+}
